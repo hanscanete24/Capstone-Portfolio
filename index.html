@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Capstone Project | Team Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Space+Grotesk:wght@300;500;700&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Noise Overlay -->
+    <div class="noise-overlay"></div>
+
+    <!-- Background Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">CAPSTONE<span class="accent">.</span></div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#technologies">Tech</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-content" data-aos="fade-up">
+            <h1 class="hero-title">OUR CAPSTONE <span class="text-gradient">PROJECT</span></h1>
+            <p class="hero-subtitle">“A collaborative system built through innovation and teamwork”</p>
+            <a href="#team" class="cta-button">Meet the Team</a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+            <p>Scroll Down</p>
+        </div>
+    </section>
+
+    <!-- Team Members Section -->
+    <section id="team" class="team-section">
+        <div class="section-header large-header" data-aos="fade-up">
+            <span class="section-tag">01 / The Talent</span>
+            <h2>The <span class="text-gradient">Innovators</span></h2>
+            <p>Meet the minds behind the project</p>
+        </div>
+
+        <div class="marquee-wrapper">
+            <div class="marquee-track">
+                <!-- Member 1 -->
+                <div class="team-card-container">
+                    <div class="team-card">
+                        <div class="card-content">
+                            <div class="profile-img">
+                                <img src="hansel.jpg" alt="Hansel Cañete">
+                            </div>
+                            <h3>Hansel Cañete</h3>
+                            <span class="role">System Analyst & Programmer</span>
+                            <p class="caption">“Transforms complex system requirements into elegant, efficient code solutions. Specializes in backend architecture and database optimization, ensuring our project runs smoothly behind the scenes.”</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Member 2 -->
+                <div class="team-card-container">
+                    <div class="team-card">
+                        <div class="card-content">
+                            <div class="profile-img">
+                                <img src="winmar.jpg" alt="Winmar Faburada">
+                            </div>
+                            <h3>Winmar Faburada</h3>
+                            <span class="role">System Analyst & Project Manager</span>
+                            <p class="caption">“Masterfully orchestrates project planning, analysis, and team coordination. Bridges the gap between technical requirements and business objectives, keeping our vision aligned and deadlines met.”</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Member 3 -->
+                <div class="team-card-container">
+                    <div class="team-card">
+                        <div class="card-content">
+                            <div class="profile-img">
+                                <img src="jemcel.jpg" alt="Jemcel Aniñon">
+                            </div>
+                            <h3>Jemcel Aniñon</h3>
+                            <span class="role">Project Manager</span>
+                            <p class="caption">“Drives seamless project execution through strategic planning and effective team collaboration. Ensures milestones are achieved on time while maintaining high quality standards and team morale.”</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Member 4 -->
+                <div class="team-card-container">
+                    <div class="team-card">
+                        <div class="card-content">
+                            <div class="profile-img">
+                                <img src="gio.jpg" alt="Gio Fabor">
+                            </div>
+                            <h3>Gio Fabor</h3>
+                            <span class="role">Software Tester</span>
+                            <p class="caption">“Guarantees exceptional software quality through comprehensive testing methodologies and meticulous validation processes. Identifies potential issues before they impact users, ensuring reliability.”</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Member 5 -->
+                <div class="team-card-container">
+                    <div class="team-card">
+                        <div class="card-content">
+                            <div class="profile-img">
+                                <img src="soysoy.jpg" alt="Edison Acabodillo">
+                            </div>
+                            <h3>Edison Acabodillo</h3>
+                            <span class="role">Technical Writer</span>
+                            <p class="caption">“Crafts clear, comprehensive documentation that makes complex technical concepts accessible. Creates user guides, API documentation, and system manuals that enhance project usability.”</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Member 6 -->
+                <div class="team-card-container">
+                    <div class="team-card">
+                        <div class="card-content">
+                            <div class="profile-img">
+                                <img src="jebert.jpg" alt="Jebert Aplicador">
+                            </div>
+                            <h3>Jebert Aplicador</h3>
+                            <span class="role">Software Engineer</span>
+                            <p class="caption">“Designs and develops robust system components with technical precision and innovative problem-solving. Focuses on scalable architecture and clean code practices for long-term maintainability.”</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Capstone Overview Section -->
+    <section id="overview" class="overview-section">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-tag">02 / The Mission</span>
+            <h2>Project <span class="text-gradient">Overview</span></h2>
+        </div>
+        <div class="overview-container">
+            <div class="info-card" data-aos="fade-right">
+                <div class="card-icon"><i class="fas fa-bullseye"></i></div>
+                <h3>Objective</h3>
+                <p>To develop a comprehensive solution that addresses real-world problems through innovative technology and efficient system design.</p>
+            </div>
+            <div class="info-card" data-aos="fade-left">
+                <div class="card-icon"><i class="fas fa-rocket"></i></div>
+                <h3>Purpose</h3>
+                <p>Designed to streamline processes, enhance user experience, and demonstrate the practical application of our academic learning.</p>
+            </div>
+        </div>
+
+        <!-- New Features Section -->
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-tag">03 / Capabilities</span>
+            <h2>System <span class="text-gradient">Features</span></h2>
+            <p>Key capabilities of our solution</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="feature-icon"><i class="fas fa-lock"></i></div>
+                <h4>Secure Authentication</h4>
+                <p>Robust user verification system with role-based access control and encrypted data protection.</p>
+            </div>
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="feature-icon"><i class="fas fa-chart-line"></i></div>
+                <h4>Real-time Analytics</h4>
+                <p>Interactive dashboard providing live data visualization and insightful reporting metrics.</p>
+            </div>
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="feature-icon"><i class="fas fa-mobile-alt"></i></div>
+                <h4>Responsive Interface</h4>
+                <p>Seamless experience across all devices, ensuring accessibility for every user type.</p>
+            </div>
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+                <div class="feature-icon"><i class="fas fa-database"></i></div>
+                <h4>Efficient Data Management</h4>
+                <p>Optimized database structure ensuring fast retrieval and reliable storage of information.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Development Roadmap Section -->
+    <section class="timeline-section">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-tag">04 / Journey</span>
+            <h2>Development <span class="text-gradient">Roadmap</span></h2>
+            <p>Our journey from concept to completion</p>
+        </div>
+        <div class="timeline">
+            <!-- Phase 1 -->
+            <div class="timeline-item" data-aos="fade-right">
+                <div class="timeline-content">
+                    <span class="timeline-date">Phase 1</span>
+                    <h3>Planning & Analysis</h3>
+                    <p>Requirements gathering, feasibility study, and system architecture design.</p>
+                </div>
+            </div>
+            <!-- Phase 2 -->
+            <div class="timeline-item" data-aos="fade-left">
+                <div class="timeline-content">
+                    <span class="timeline-date">Phase 2</span>
+                    <h3>Design & Prototyping</h3>
+                    <p>UI/UX design, database modeling, and creation of interactive prototypes.</p>
+                </div>
+            </div>
+            <!-- Phase 3 -->
+            <div class="timeline-item" data-aos="fade-right">
+                <div class="timeline-content">
+                    <span class="timeline-date">Phase 3</span>
+                    <h3>Development</h3>
+                    <p>Core system implementation, coding of modules, and integration of features.</p>
+                </div>
+            </div>
+            <!-- Phase 4 -->
+            <div class="timeline-item" data-aos="fade-left">
+                <div class="timeline-content">
+                    <span class="timeline-date">Phase 4</span>
+                    <h3>Testing & Deployment</h3>
+                    <p>System testing, bug fixing, documentation, and final presentation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technologies Used Section -->
+    <section id="technologies" class="tech-section">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-tag">05 / The Stack</span>
+            <h2>Tech <span class="text-gradient">Stack</span></h2>
+            <p>Powered by modern technologies</p>
+        </div>
+        <div class="tech-grid">
+            <div class="tech-item" data-aos="zoom-in" data-aos-delay="100">
+                <i class="fab fa-html5"></i>
+                <span>HTML5</span>
+            </div>
+            <div class="tech-item" data-aos="zoom-in" data-aos-delay="200">
+                <i class="fab fa-css3-alt"></i>
+                <span>CSS3</span>
+            </div>
+            <div class="tech-item" data-aos="zoom-in" data-aos-delay="300">
+                <i class="fab fa-js"></i>
+                <span>JavaScript</span>
+            </div>
+            <div class="tech-item" data-aos="zoom-in" data-aos-delay="400">
+                <i class="fas fa-code"></i>
+                <span>VS Code</span>
+            </div>
+            <div class="tech-item" data-aos="zoom-in" data-aos-delay="500">
+                <i class="fab fa-github"></i>
+                <span>GitHub</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">CAPSTONE GROUP</div>
+            <p>Academic Year 2025-2026</p>
+            <p class="small">Designed & Built for Capstone Presentation</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
